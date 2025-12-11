@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+trip_data.csv
+trip_cost_model.pkl
+.env
+*.log
